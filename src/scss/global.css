@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+}
+
+::-webkit-scrollbar {
+  width: 2px;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff;
+  display: none;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8a8a8a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8a8a8a;
+}/*# sourceMappingURL=global.css.map */
